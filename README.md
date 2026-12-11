@@ -2,6 +2,28 @@
 
 A repository for evaluating LLM agents.
 
+![How agent-eval works](docs/how-it-works.svg)
+
+## What is this?
+
+An AI agent is a program that uses a language model to get things done: it reads a
+request, decides which tools to use (search, a calculator, a trading API), and answers.
+Agents are hard to trust because they don't behave the same way twice, and a small
+change to a prompt or a model can quietly make them worse.
+
+This project is **an exam for AI agents**:
+
+- You write the questions once, together with what a good answer looks like.
+- The agent sits the exam several times, since its answers vary from run to run.
+- Everything it does is recorded, not just its final answer: which tools it used,
+  with which inputs, how long it took and what it cost.
+- Each attempt is graded by automatic checks, and by an AI judge for the things
+  a simple check can't see, like whether the answer made up a number.
+- You get a report card, and it's compared with the last one. If a change made
+  the agent worse, you find out before your users do.
+
+## In more detail
+
 `agent_eval` is a small, dependency-light framework for testing tool-using and
 multi-agent LLM systems the way they actually fail: wrong tool, wrong arguments,
 wrong order, made-up numbers, flaky behaviour across runs, cost and latency creep.

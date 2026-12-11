@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif">
+<defs><marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#6B7280"/></marker></defs>
+<rect x="0" y="0" width="1000" height="580" rx="18" fill="#FFFFFF"/>
+<text x="40" y="58" font-size="26" font-weight="700" fill="#111827">How agent-eval works</text>
+<text x="40" y="88" font-size="16" fill="#4B5563">Think of it as an exam for an AI agent: same questions, graded the same way, every time you change it.</text>
+<rect x="40" y="120" width="280" height="160" rx="14" fill="#E8F0FE" stroke="#4C7BD9" stroke-width="2"/>
+<circle cx="70" cy="152" r="15" fill="#4C7BD9"/>
+<text x="70" y="158" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">1</text>
+<text x="96" y="158" font-size="17" font-weight="700" fill="#111827">The questions</text>
+<text x="60" y="196" font-size="15" fill="#374151">A list of tasks, each with</text>
+<text x="60" y="218" font-size="15" fill="#374151">what a good answer looks like</text>
+<text x="60" y="262" font-size="13" fill="#6B7280" font-family="SFMono-Regular, Menlo, Consolas, monospace">dataset (.jsonl cases)</text>
+<rect x="360" y="120" width="280" height="160" rx="14" fill="#F1EAFD" stroke="#8B5CF6" stroke-width="2"/>
+<circle cx="390" cy="152" r="15" fill="#8B5CF6"/>
+<text x="390" y="158" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">2</text>
+<text x="416" y="158" font-size="17" font-weight="700" fill="#111827">The agent takes the test</text>
+<text x="380" y="196" font-size="15" fill="#374151">Each question is asked several</text>
+<text x="380" y="218" font-size="15" fill="#374151">times, because AI answers vary</text>
+<text x="380" y="262" font-size="13" fill="#6B7280" font-family="SFMono-Regular, Menlo, Consolas, monospace">trials (k runs per case)</text>
+<rect x="680" y="120" width="280" height="160" rx="14" fill="#E3F6F3" stroke="#14A08A" stroke-width="2"/>
+<circle cx="710" cy="152" r="15" fill="#14A08A"/>
+<text x="710" y="158" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">3</text>
+<text x="736" y="158" font-size="17" font-weight="700" fill="#111827">Every step is recorded</text>
+<text x="700" y="196" font-size="15" fill="#374151">Which tools it used and how,</text>
+<text x="700" y="218" font-size="15" fill="#374151">its answer, the time and the cost</text>
+<text x="700" y="262" font-size="13" fill="#6B7280" font-family="SFMono-Regular, Menlo, Consolas, monospace">trajectory</text>
+<rect x="680" y="340" width="280" height="160" rx="14" fill="#FDF3E1" stroke="#D9931E" stroke-width="2"/>
+<circle cx="710" cy="372" r="15" fill="#D9931E"/>
+<text x="710" y="378" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">4</text>
+<text x="736" y="378" font-size="17" font-weight="700" fill="#111827">Grading</text>
+<text x="700" y="416" font-size="15" fill="#374151">Automatic checks for the facts,</text>
+<text x="700" y="438" font-size="15" fill="#374151">plus an AI judge for quality</text>
+<text x="700" y="482" font-size="13" fill="#6B7280" font-family="SFMono-Regular, Menlo, Consolas, monospace">code graders + LLM judge</text>
+<rect x="360" y="340" width="280" height="160" rx="14" fill="#E7F6E9" stroke="#3A9B4F" stroke-width="2"/>
+<circle cx="390" cy="372" r="15" fill="#3A9B4F"/>
+<text x="390" y="378" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">5</text>
+<text x="416" y="378" font-size="17" font-weight="700" fill="#111827">The report card</text>
+<text x="380" y="416" font-size="15" fill="#374151">Did it pass at least once?</text>
+<text x="380" y="438" font-size="15" fill="#374151">Did it pass every single time?</text>
+<text x="380" y="482" font-size="13" fill="#6B7280" font-family="SFMono-Regular, Menlo, Consolas, monospace">pass@k, pass^k, cost, latency</text>
+<rect x="40" y="340" width="280" height="160" rx="14" fill="#FDE9E6" stroke="#D2553F" stroke-width="2"/>
+<circle cx="70" cy="372" r="15" fill="#D2553F"/>
+<text x="70" y="378" font-size="16" font-weight="700" fill="#FFFFFF" text-anchor="middle">6</text>
+<text x="96" y="378" font-size="17" font-weight="700" fill="#111827">Compare with last time</text>
+<text x="60" y="416" font-size="15" fill="#374151">If a change made the agent</text>
+<text x="60" y="438" font-size="15" fill="#374151">worse, the check fails</text>
+<text x="60" y="482" font-size="13" fill="#6B7280" font-family="SFMono-Regular, Menlo, Consolas, monospace">baseline regression check (CI)</text>
+<line x1="322" y1="200" x2="356" y2="200" stroke="#6B7280" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="642" y1="200" x2="676" y2="200" stroke="#6B7280" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="820" y1="282" x2="820" y2="336" stroke="#6B7280" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="678" y1="420" x2="644" y2="420" stroke="#6B7280" stroke-width="2.5" marker-end="url(#arr)"/>
+<line x1="358" y1="420" x2="324" y2="420" stroke="#6B7280" stroke-width="2.5" marker-end="url(#arr)"/>
+<text x="40" y="545" font-size="14" fill="#6B7280">Fix the agent, run the exam again, and see right away whether it got better or worse.</text>
+</svg>
