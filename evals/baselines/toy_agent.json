@@ -1,0 +1,15 @@
+{
+  "name": "toy_agent",
+  "pass_rate": 0.7916666666666666,
+  "pass_hat_k": 0.75,
+  "cases": {
+    "weather-istanbul": 1.0,
+    "weather-eskisehir-tr": 1.0,
+    "weather-unknown-city": 0.3333333333333333,
+    "weather-compare": 0.0,
+    "fx-usd-try": 1.0,
+    "fx-multiturn": 1.0,
+    "math-basic": 1.0,
+    "smalltalk-no-tools": 1.0
+  }
+}
